@@ -4,5 +4,7 @@ python-decouple>=3.8
 
 django-axes
 django-ckeditor
-
 django-jazzmin
+
+gunicorn
+whitenoise
